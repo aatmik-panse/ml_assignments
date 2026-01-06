@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+ Charged Off       0.91      0.43      0.59     14039
+  Fully Paid       0.88      0.99      0.93     60086
+
+    accuracy                           0.89     74125
+   macro avg       0.90      0.71      0.76     74125
+weighted avg       0.89      0.89      0.87     74125

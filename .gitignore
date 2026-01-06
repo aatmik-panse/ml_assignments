@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Machine Learning Models & Artifacts
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pt
+*.pth
+artifacts/
+models/
+
+# Logs
+logs/
+*.log
+
+# Data files (uncomment if you don't want to track large datasets)
+# *.csv
+# *.json
+# data/
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Reports (uncomment if you want to ignore generated reports)
+# reports/
+
+# Project specific
+*.pdf
+*.docx
